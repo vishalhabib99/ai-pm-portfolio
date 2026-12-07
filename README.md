@@ -4,7 +4,7 @@ Structured record of product work as an AI Product Manager: how problems were fr
 
 ## About
 
-Written by [Vishal Habib](https://github.com/vishalhabib99) — Product Leader currently building the Agentic AI Digital Advisor at Vanguard ($6B+ LOB, 4M+ MAU), previously launched one of the first autonomous enterprise Agentic AI platforms in US telecom at T-Mobile (75% adoption, 80% CSAT). Full background: [LinkedIn](https://www.linkedin.com/in/vishal-habib/) · [website](https://vishalhabib.netlify.app/).
+Written by [Vishal Habib](https://github.com/vishalhabib99) — Product Leader currently building the Agentic AI Digital Advisor at Vanguard ($6B+ LOB, 4M+ MAU), previously launched one of the first autonomous enterprise Agentic AI platforms in US telecom at T-Mobile (75% adoption, 80% CSAT). Full background: [LinkedIn](https://www.linkedin.com/in/vishal-habib/).
 
 The PRDs and prototypes below are separate from that employer work (nothing proprietary or confidential included) — they're where new ideas get tested using the same rigor: real data, real code, honest evals.
 
