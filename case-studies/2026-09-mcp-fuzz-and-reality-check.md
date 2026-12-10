@@ -2,6 +2,8 @@
 
 **Date:** 2026-09-05 to 2026-09-06
 
+> **Update (2026-12-10):** `mcp-fuzz`, `mcp-reality-check` and `mcp-trust-check` have since been merged into [`mcp-doctor`](https://github.com/vishalhabib99/mcp-doctor) (`fuzz` and `verdict` from v1.25.0; the reality checks now run in `guard`), and their repos are archived. The work described here lives on there.
+
 ## What this is
 
 [mcp-doctor](https://github.com/vishalhabib99/mcp-doctor) reads an MCP server's source and never runs it — it checks whether tools are documented and free of obvious security smells. That's one axis of "is this a good MCP server." Two more axes were missing: does a tool fail safely when called wrong, and does it actually work when called right. This case study covers building both — [mcp-fuzz](https://github.com/vishalhabib99/mcp-fuzz) and [mcp-reality-check](https://github.com/vishalhabib99/mcp-reality-check) — and two separate incidents, one per tool, where dogfooding caught a real bug in the tool itself before it did damage. The bugs are the point of this writeup, not the feature list.

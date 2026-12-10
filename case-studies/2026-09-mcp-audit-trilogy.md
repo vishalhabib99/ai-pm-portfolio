@@ -2,6 +2,8 @@
 
 **Date:** 2026-08-30 to 2026-09-06
 
+> **Update (2026-12-10):** `mcp-fuzz`, `mcp-reality-check` and `mcp-trust-check` have since been merged into [`mcp-doctor`](https://github.com/vishalhabib99/mcp-doctor) (`fuzz` and `verdict` from v1.25.0; the reality checks now run in `guard`), and their repos are archived. The work described here lives on there.
+
 ## What this is
 
 One MCP server can be broken in three independent ways: undocumented or unsafe on paper, crash-prone when called wrong, or silently wrong when called right. No single check covers all three, so this became three separate open-source tools — [mcp-doctor](https://github.com/vishalhabib99/mcp-doctor), [mcp-fuzz](https://github.com/vishalhabib99/mcp-fuzz), and [mcp-reality-check](https://github.com/vishalhabib99/mcp-reality-check) — built over about a week, each pointed at real, popular, previously-untested servers instead of toy fixtures. All three caught a real bug in themselves this way, and one of those bugs almost caused a public correction that never should have been necessary. This is that story, one incident per tool.
