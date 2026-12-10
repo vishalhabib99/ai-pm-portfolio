@@ -2,6 +2,8 @@
 
 **Author:** Vishal Habib · **Date:** 2026-10-02 · **Period:** 2026-09-26 to 2026-09-28 · **Method:** [`/build-or-not`](https://github.com/vishalhabib99/ai-pm-skills), with the bar written down before the check ran
 
+> **Update:** [Part 2](2026-12-decision-log-part-2.md) covers the next 24 calls (2026-10-12 to 12-06), including how the scan-by-issue bet below ended: 4 outside requests against a bar of 10, a miss.
+
 ## The short version
 
 In three days I checked six ideas. Four never got built, one got built and then parked, and one stayed a published failure. The first four were each decided by a bar I set before looking; the last two were decided by red-team results I published. After the third idea in a row failed, I stopped generating ideas and put the time into getting outside users for what already existed. That became [scan by issue](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/experiments/2026-09-scan-by-issue.md).
